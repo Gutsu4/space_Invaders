@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ブラウザで遊べるレトロアーケード風Space Invaders。ゲームセンターの筐体がそのままWebに。">
+  <title>Space Invaders — Arcade</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👾</text></svg>">
+</head>
+<body>
+  <div class="arcade-room">
+
+    <!-- ===== アーケード筐体 ===== -->
+    <div class="cabinet">
+
+      <!-- ヘッダーパネル（マーキー） -->
+      <div class="cabinet-header" id="cabinet-header">
+        <span class="header-decoration left">👾</span>
+        <span class="header-title">SPACE INVADERS</span>
+        <span class="header-decoration right">👾</span>
+      </div>
+
+      <!-- モニター部分 -->
+      <div class="cabinet-monitor">
+        <div class="monitor-bezel">
+          <canvas id="game-canvas"></canvas>
+          <div class="crt-overlay"></div>
+          <div class="crt-bloom"></div>
+        </div>
+      </div>
+
+      <!-- コントロールパネル -->
+      <div class="cabinet-controls">
+        <!-- ジョイスティック -->
+        <div class="joystick-area">
+          <div class="joystick-base">
+            <div class="joystick-stick" id="joystick-stick"></div>
+          </div>
+          <span class="joystick-label">← →</span>
+        </div>
+
+        <!-- ボタン -->
+        <div class="buttons-area">
+          <div class="btn-group">
+            <div class="arcade-btn fire" id="btn-fire">FIRE</div>
+            <span class="btn-label">SPACE</span>
+          </div>
+          <div class="btn-group">
+            <div class="arcade-btn start" id="btn-start">START</div>
+            <span class="btn-label">ENTER</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- コイン投入口 -->
+      <div class="cabinet-footer">
+        <div class="coin-slot" id="coin-slot"></div>
+        <span class="insert-coin-text" id="insert-coin-text">INSERT COIN</span>
+      </div>
+
+    </div>
+
+    <!-- 操作ヒント -->
+    <div class="key-hints">
+      <span><kbd>←</kbd><kbd>→</kbd> Move</span>
+      <span><kbd>SPACE</kbd> Fire</span>
+      <span><kbd>ENTER</kbd> Coin</span>
+      <span><kbd>P</kbd> Pause</span>
+    </div>
+
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
